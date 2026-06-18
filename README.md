@@ -10,7 +10,7 @@ Highly optimized React icon components for the IT-RANKS Technology design system
 ## Installation
 
 ```bash
-npm install it-ranks-icons
+npm install it-ranks-technology-icons
 ```
 
 ## Usage
@@ -20,7 +20,7 @@ npm install it-ranks-icons
 Use the `Icon` component when the icon name comes from data or configuration:
 
 ```tsx
-import { Icon } from "it-ranks-icons";
+import { Icon } from "it-ranks-technology-icons";
 
 export function Example() {
   return (
@@ -34,7 +34,7 @@ export function Example() {
 Import only the icons you need for the smallest bundle:
 
 ```tsx
-import { Settings01, ChevronDown } from "it-ranks-icons";
+import { Settings01, ChevronDown } from "it-ranks-technology-icons";
 
 export function Example() {
   return (
@@ -49,9 +49,9 @@ export function Example() {
 ### Subpath imports
 
 ```tsx
-import { Icon } from "it-ranks-icons/Icon";
-import type { IconName } from "it-ranks-icons/types";
-import { Activity } from "it-ranks-icons/components";
+import { Icon } from "it-ranks-technology-icons/Icon";
+import type { IconName } from "it-ranks-technology-icons/types";
+import { Activity } from "it-ranks-technology-icons/components";
 ```
 
 ## Props
