@@ -3,7 +3,9 @@ import resolve from '@rollup/plugin-node-resolve';
 
 export default {
   input: 'src/index.ts',
+  treeshake: false,
   output: [
+
     {
       dir: 'dist',
       format: 'esm',
