@@ -14,12 +14,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/IT-RANKS-Technology/it-ranks-icons.git"
+    "url": "git+https://github.com/kareem-shabana/it-ranks-technology-icons.git"
   },
   "bugs": {
-    "url": "https://github.com/IT-RANKS-Technology/it-ranks-icons/issues"
+    "url": "https://github.com/kareem-shabana/it-ranks-technology-icons/issues"
   },
-  "homepage": "https://github.com/IT-RANKS-Technology/it-ranks-icons#readme",
+  "homepage": "https://github.com/kareem-shabana/it-ranks-technology-icons#readme",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
