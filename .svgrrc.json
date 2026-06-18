@@ -1,0 +1,23 @@
+{
+  "icon": true,
+  "typescript": true,
+  "ref": true,
+  "jsxRuntime": "automatic",
+  "replaceAttrValues": {
+    "#000000": "currentColor",
+    "#000": "currentColor"
+  },
+  "svgo": true,
+  "svgoConfig": {
+    "plugins": [
+      {
+        "name": "preset-default",
+        "params": {
+          "overrides": {
+            "removeViewBox": false
+          }
+        }
+      }
+    ]
+  }
+}
